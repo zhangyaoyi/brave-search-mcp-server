@@ -1,6 +1,8 @@
 services:
   mcp-server:
     build: .
+    image: brave-search-mcp
+    container_name: brave-search-mcp
     cap_drop:
       - all
     deploy:
